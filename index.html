@@ -8,9 +8,9 @@
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
   :root {
-    --green: #00ff41;
-    --green-dim: #00ff4133;
-    --green-glow: #00ff4188;
+    --green: #0099ff;
+    --green-dim: #0099ff33;
+    --green-glow: #0099ff88;
     --bg: #0a0a0a;
     --card-bg: #0f0f0f;
     --border: #1a1a1a;
@@ -36,8 +36,8 @@
       0deg,
       transparent,
       transparent 2px,
-      rgba(0, 255, 65, 0.015) 2px,
-      rgba(0, 255, 65, 0.015) 4px
+      rgba(0, 153, 255, 0.015) 2px,
+      rgba(0, 153, 255, 0.015) 4px
     );
     pointer-events: none;
     z-index: 999;
@@ -69,8 +69,8 @@
     font-size: 0.7rem;
     letter-spacing: 0.25em;
     text-transform: uppercase;
-    color: #00ff4166;
-    border: 1px solid #00ff4166;
+    color: #0099ff66;
+    border: 1px solid #0099ff66;
     padding: 5px 14px;
     border-radius: 2px;
     margin-bottom: 28px;
@@ -96,7 +96,7 @@
 
   .tagline {
     font-size: 1rem;
-    color: #00cc33;
+    color: #0088dd;
     opacity: 0.85;
     line-height: 1.7;
     letter-spacing: 0.5px;
@@ -109,7 +109,7 @@
   }
 
   .prompt-symbol {
-    color: #00cc33;
+    color: #0088dd;
     opacity: 0.7;
   }
 
@@ -118,7 +118,7 @@
     font-size: 0.68rem;
     letter-spacing: 0.3em;
     text-transform: uppercase;
-    color: #00ff4166;
+    color: #0099ff66;
     margin-bottom: 22px;
     animation: fadeSlideIn 0.8s 0.5s ease both;
   }
@@ -143,7 +143,7 @@
 
   .card:hover {
     border-color: var(--green-glow);
-    box-shadow: 0 0 28px rgba(0, 255, 65, 0.08), inset 0 0 28px rgba(0, 255, 65, 0.02);
+    box-shadow: 0 0 28px rgba(0, 153, 255, 0.08), inset 0 0 28px rgba(0, 153, 255, 0.02);
     transform: translateY(-4px);
   }
 
@@ -177,7 +177,7 @@
   .card p {
     font-size: 0.78rem;
     line-height: 1.65;
-    color: #00bb33;
+    color: #0077cc;
     opacity: 0.75;
   }
 
@@ -192,9 +192,9 @@
     font-size: 0.62rem;
     letter-spacing: 0.08em;
     padding: 3px 10px;
-    border: 1px solid #00ff4166;
+    border: 1px solid #0099ff66;
     border-radius: 3px;
-    color: #00ff4166;
+    color: #0099ff66;
   }
 
   /* ========== CTA ========== */
@@ -237,7 +237,7 @@
 
   .btn-contact:hover {
     color: #000;
-    box-shadow: 0 0 36px rgba(0, 255, 65, 0.25);
+    box-shadow: 0 0 36px rgba(0, 153, 255, 0.25);
   }
 
   /* ---- toast ---- */
@@ -441,7 +441,7 @@
 
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(0, 255, 65, ' + p.alpha + ')';
+        ctx.fillStyle = 'rgba(0, 153, 255, ' + p.alpha + ')';
         ctx.fill();
       }
       requestAnimationFrame(draw);
